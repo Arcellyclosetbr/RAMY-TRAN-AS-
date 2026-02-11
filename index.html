@@ -1,0 +1,1054 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramy Tranças | Especialista em Tranças Afro</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --verde-principal: #068562;
+            --verde-escuro: #013F4A;
+            --verde-claro: #0da87e;
+            --verde-suave: #e6f7f3;
+            --verde-destaque: #06c994;
+            --branco: #ffffff;
+            --cinza-claro: #f8f9fa;
+            --cinza: #e9ecef;
+            --sombra: rgba(0, 0, 0, 0.08);
+            --sombra-forte: rgba(1, 63, 74, 0.15);
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            background-color: var(--branco);
+            color: #333;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        /* HEADER */
+        header {
+            background: linear-gradient(90deg, var(--verde-escuro), var(--verde-principal));
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .menu {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transition: transform 0.3s;
+        }
+        
+        .logo:hover {
+            transform: scale(1.02);
+        }
+        
+        .logo-img {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            border: 3px solid var(--branco);
+            object-fit: cover;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        
+        .logo-text {
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: var(--branco);
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.2);
+        }
+        
+        .logo-text span {
+            color: var(--verde-destaque);
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+        
+        .nav-links a {
+            color: var(--branco);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.05rem;
+            position: relative;
+            padding: 5px 0;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: var(--verde-destaque);
+        }
+        
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--verde-destaque);
+            transition: width 0.3s ease;
+        }
+        
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+        
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--branco);
+            font-size: 1.8rem;
+            cursor: pointer;
+        }
+        
+        /* HERO */
+        .hero {
+            background: linear-gradient(rgba(1, 63, 74, 0.85), rgba(6, 133, 98, 0.85)),
+                        url('https://www.google.com/search?client=ms-android-samsung-ss&hs=5OKp&sca_esv=3ef4ee282b12278c&sxsrf=ANbL-n4vGnbkIvAiMy24YvCoFEzbqUWkOQ:1770755036519&udm=2&fbs=ADc_l-acAb_3MMOAUx0zmbUpgBqRiigBgL2I_pgQa-94zvB056b93wKmVeAAORa3GINFZT67RHmD8tBnhEcNAi-9cSkygcRso6EAAP-mMgzrvRvFk1ELx5VoZeJ2NdMeYP-OLqzHvoytR3LP9gVZq1sJJ6gr3ZgcFQymL6meaUuakXlZR9UrT-crWo9ebGlwMYHhE9yd3vslWnq3SNCjfX0rd957rnuiglhpgjtCcJ3D_stXwZE1bck&q=flor+rara&sa=X&ved=2ahUKEwiFjr7H4M-SAxWKpZUCHYGQGtwQtKgLegQIERAB&biw=384&bih=751&dpr=1.88');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--branco);
+            text-align: center;
+            padding: 150px 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 90vh;
+        }
+        
+        .hero h1 {
+            font-size: 3.2rem;
+            margin-bottom: 20px;
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            max-width: 800px;
+            line-height: 1.2;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+        
+        /* BOTÕES */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 20px;
+            padding: 16px 36px;
+            background: linear-gradient(135deg, var(--verde-principal), var(--verde-claro));
+            border-radius: 50px;
+            color: var(--branco);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 15px rgba(6, 133, 98, 0.3);
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background: linear-gradient(135deg, var(--verde-claro), var(--verde-principal));
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(6, 133, 98, 0.4);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid var(--branco);
+            box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--branco);
+            color: var(--verde-principal);
+        }
+        
+        /* SEÇÕES */
+        section {
+            padding: 100px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .titulo {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .titulo h2 {
+            color: var(--verde-escuro);
+            font-size: 2.5rem;
+            font-family: 'Quicksand', sans-serif;
+            font-weight: 700;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+        
+        .titulo h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--verde-principal), var(--verde-claro));
+            border-radius: 2px;
+        }
+        
+        .titulo p {
+            color: #666;
+            max-width: 700px;
+            margin: 15px auto 0;
+            font-size: 1.1rem;
+        }
+        
+        /* SOBRE */
+        .sobre {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+        
+        .sobre-img {
+            width: 100%;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.5s;
+        }
+        
+        .sobre-img:hover {
+            transform: scale(1.02);
+        }
+        
+        .sobre-content h3 {
+            color: var(--verde-escuro);
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            font-family: 'Quicksand', sans-serif;
+        }
+        
+        .sobre-content p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            color: #555;
+        }
+        
+        .sobre-destaque {
+            background: var(--verde-suave);
+            padding: 25px;
+            border-radius: 15px;
+            margin-top: 25px;
+            border-left: 5px solid var(--verde-principal);
+        }
+        
+        .sobre-destaque i {
+            color: var(--verde-principal);
+            margin-right: 10px;
+            font-size: 1.2rem;
+        }
+        
+        /* CARDS SERVIÇOS */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        
+        .card {
+            background: var(--branco);
+            border-radius: 20px;
+            box-shadow: 0 10px 25px var(--sombra);
+            overflow: hidden;
+            transition: all 0.4s ease;
+            position: relative;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        
+        .card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 35px var(--sombra-forte);
+        }
+        
+        .card-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--verde-destaque);
+            color: var(--branco);
+            padding: 8px 15px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            z-index: 2;
+        }
+        
+        .card-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .card:hover .card-img {
+            transform: scale(1.05);
+        }
+        
+        .card-content {
+            padding: 25px;
+        }
+        
+        .card-content h3 {
+            color: var(--verde-escuro);
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            font-family: 'Quicksand', sans-serif;
+        }
+        
+        .card-content p {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 1rem;
+        }
+        
+        .card-price {
+            color: var(--verde-principal);
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        
+        .card-features {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+        
+        .card-features li {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .card-features i {
+            color: var(--verde-claro);
+            margin-right: 10px;
+            font-size: 0.9rem;
+        }
+        
+        /* GALERIA */
+        .galeria {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .galeria-item {
+            position: relative;
+            border-radius: 15px;
+            overflow: hidden;
+            height: 280px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+        }
+        
+        .galeria-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        
+        .galeria-item:hover img {
+            transform: scale(1.1);
+        }
+        
+        .galeria-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(1, 63, 74, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.4s;
+        }
+        
+        .galeria-item:hover .galeria-overlay {
+            opacity: 1;
+        }
+        
+        .galeria-overlay i {
+            color: var(--branco);
+            font-size: 2.5rem;
+        }
+        
+        /* CONTATO */
+        .contato {
+            background: linear-gradient(135deg, var(--verde-escuro), var(--verde-principal));
+            color: var(--branco);
+            border-radius: 30px;
+            padding: 70px 40px;
+            text-align: center;
+            box-shadow: 0 15px 30px rgba(1, 63, 74, 0.2);
+        }
+        
+        .contato h2 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            font-family: 'Quicksand', sans-serif;
+        }
+        
+        .contato p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            opacity: 0.9;
+        }
+        
+        /* FOOTER */
+        footer {
+            background: var(--verde-escuro);
+            color: var(--branco);
+            padding: 60px 20px 30px;
+            margin-top: 50px;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-col h3 {
+            font-family: 'Quicksand', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            color: var(--verde-destaque);
+        }
+        
+        .footer-col p, .footer-col a {
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 12px;
+            display: block;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-col a:hover {
+            color: var(--verde-destaque);
+        }
+        
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+        }
+        
+        .social-icons a:hover {
+            background: var(--verde-destaque);
+            transform: translateY(-5px);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.95rem;
+        }
+        
+        /* WHATSAPP */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25d366;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: var(--branco);
+            font-size: 2.2rem;
+            text-decoration: none;
+            box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+            z-index: 100;
+            transition: all 0.3s;
+            animation: pulse 2s infinite;
+        }
+        
+        .whatsapp-float:hover {
+            background: #128c7e;
+            transform: scale(1.1);
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.6);
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+        
+        /* MODAL GALERIA */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .modal-content {
+            max-width: 90%;
+            max-height: 90%;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .modal-img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .modal-close {
+            position: absolute;
+            top: 20px;
+            right: 30px;
+            color: var(--branco);
+            font-size: 3rem;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+        
+        .modal-close:hover {
+            color: var(--verde-destaque);
+        }
+        
+        /* RESPONSIVIDADE */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .sobre {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .sobre-img {
+                max-width: 500px;
+                margin: 0 auto;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-links {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background: linear-gradient(135deg, var(--verde-escuro), var(--verde-principal));
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                padding-top: 50px;
+                gap: 40px;
+                transition: left 0.5s ease;
+                z-index: 999;
+            }
+            
+            .nav-links.active {
+                left: 0;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .hero {
+                padding: 120px 20px;
+                min-height: 80vh;
+            }
+            
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            section {
+                padding: 80px 20px;
+            }
+            
+            .titulo h2 {
+                font-size: 2rem;
+            }
+            
+            .btn {
+                padding: 14px 28px;
+                font-size: 1rem;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .contato {
+                padding: 50px 20px;
+            }
+            
+            .whatsapp-float {
+                width: 60px;
+                height: 60px;
+                font-size: 1.8rem;
+                bottom: 20px;
+                right: 20px;
+            }
+            
+            .card-badge {
+                font-size: 0.8rem;
+                padding: 6px 12px;
+            }
+        }
+        
+        /* ANIMAÇÕES */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* LOADER */
+        .loader {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--verde-escuro), var(--verde-principal));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+            transition: opacity 0.5s, visibility 0.5s;
+        }
+        
+        .loader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+        
+        .loader-spinner {
+            width: 70px;
+            height: 70px;
+            border: 8px solid rgba(255, 255, 255, 0.3);
+            border-top: 8px solid var(--verde-destaque);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+        
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-spinner"></div>
+    </div>
+    
+    <!-- Header -->
+    <header>
+        <div class="menu">
+            <div class="logo">
+                <img src="img/12.jpg" alt="Logo Ramy Tranças" class="logo-img">
+                <div class="logo-text">Ramy <span>Tranças</span></div>
+            </div>
+            
+            <nav>
+                <div class="nav-links" id="navLinks">
+                    <a href="#sobre">Sobre</a>
+                    <a href="#servicos">Serviços</a>
+                    <a href="#galeria">Galeria</a>
+                    <a href="#contato">Contato</a>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Hero -->
+    <section class="hero" id="inicio">
+        <h1>Tranças que Transformam: Beleza, Estilo e Autoestima</h1>
+        <p>Especialista em tranças  com técnicas modernas e produtos de qualidade para realçar sua beleza natural.</p>
+        
+        <a class="btn" href="https://wa.me/5588994458356?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank">
+            <i class="fab fa-whatsapp"></i> Agendar Horário
+        </a>
+        
+        <a class="btn btn-secondary" href="#galeria" style="margin-left: 15px;">
+            <i class="fas fa-images"></i> Ver Trabalhos
+        </a>
+    </section>
+    
+    <!-- Sobre -->
+    <section id="sobre" class="fade-in">
+        <div class="titulo">
+            <h2>Sobre Mim</h2>
+            <p>Conheça minha trajetória e paixão pela arte das tranças</p>
+        </div>
+        
+        <div class="sobre">
+            <div class="sobre-content">
+                <h3>Especialista em Tranças </h3>
+                <p>Há mais de 3 anos transformando visual e elevando a autoestima feminina através da arte das tranças. Minha missão é proporcionar beleza, conforto e durabilidade em cada trabalho.</p>
+                <p>Trabalho com técnicas modernas, sempre atualizada com as últimas tendências, utilizando produtos de alta qualidade para garantir o melhor resultado e saúde para seus cabelos.</p>
+                
+                <div class="sobre-destaque">
+                    <p><i class="fas fa-check-circle"></i> Atendimento personalizado e acolhedor</p>
+                    <p><i class="fas fa-check-circle"></i> Ambiente higienizado e seguro</p>
+                    <p><i class="fas fa-check-circle"></i> Produtos de qualidade premium</p>
+                    <p><i class="fas fa-check-circle"></i> Técnicas que preservam a saúde capilar</p>
+                </div>
+            </div>
+            
+            <img src="img/10.jpg" alt="Profissional Ramy" class="sobre-img">
+        </div>
+    </section>
+    
+    <!-- Serviços -->
+    <section id="servicos" class="fade-in">
+        <div class="titulo">
+            <h2>Serviços</h2>
+            <p>Técnicas especializadas para realçar sua beleza natural</p>
+        </div>
+        
+        <div class="grid">
+            <div class="card">
+                <div class="card-badge">perferido</div>
+                <img src="img/1.jpg" alt="Nagô com design e fita/cordão" class="card-img">
+                <div class="card-content">
+                    <h3>Coroa Trançada Real</h3>
+                    <p>Tranças nagô com design marcante e detalhe em cordão que traz elegância e personalidade. Um estilo moderno para quem gosta de se destacar com delicadeza e atitude.</p>
+                    <ul class="card-features">
+                        <li><i class="fas fa-clock"></i> Duração: 2-3 horas</li>
+                        <li><i class="fas fa-calendar"></i> Durabilidade: 4-6 semanas</li>
+                    </ul>
+                    <a href="https://wa.me/5588994458356?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." class="btn" target="_blank" style="padding: 12px 24px; font-size: 0.95rem; width: 100%;">Agendar</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="img/6.jpg" alt="" class="card-img">
+                <div class="card-content">
+                    <h3>Encanto Esculpido</h3>
+                    <p>Tranças com efeito trabalhado e encaixes perfeitos, valorizando o formato da cabeça e deixando o visual sofisticado e cheio de estilo.</p>
+                    <ul class="card-features">
+                        <li><i class="fas fa-clock"></i> Duração: 3-5 horas</li>
+                        <li><i class="fas fa-calendar"></i> Durabilidade: 6-8 semanas</li>                    
+                    </ul>
+                    <a href="https://wa.me/5588994458356?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." class="btn" target="_blank" style="padding: 12px 24px; font-size: 0.95rem; width: 100%;">Agendar</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <img src="img/7.jpg" alt="" class="card-img">
+                <div class="card-content">
+                    <h3>Espinha Imperial</h3>
+                    <p>Modelo inspirado no desenho espinha de peixe, com acabamento detalhado e alinhado. Ideal para quem busca um visual marcante, moderno e estiloso.</p>
+                    <ul class="card-features">
+                        <li><i class="fas fa-clock"></i> Duração: 1-2 horas</li>
+                        <li><i class="fas fa-calendar"></i> Durabilidade: 3-4 semanas</li>     
+                     </ul>
+                    <a href="https://wa.me/5588994458356?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." class="btn" target="_blank" style="padding: 12px 24px; font-size: 0.95rem; width: 100%;">Agendar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Galeria -->
+    <section id="galeria" class="fade-in">
+        <div class="titulo">
+            <h2>Galeria</h2>
+            <p>Confira alguns dos meus trabalhos recentes</p>
+        </div>
+        
+        <div class="galeria">
+            <div class="galeria-item">
+                <img src="img/5.jpg" alt="Trabalho 1">
+                <div class="galeria-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            
+            <div class="galeria-item">
+                <img src="img/3.jpg" alt="Trabalho 2">
+                <div class="galeria-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            
+            <div class="galeria-item">
+                <img src="img/4.jpg" alt="Trabalho 3">
+                <div class="galeria-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            
+            <div class="galeria-item">
+                <img src="img/2.jpg" alt="Trabalho 4">
+                <div class="galeria-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contato -->
+    <section id="contato" class="contato fade-in">
+        <h2>Pronta para Transformar seu Visual?</h2>
+        <p>Entre em contato e agende seu horário. Atendo em ambiente confortável e higienizado.</p>
+        
+        <a class="btn" href="https://wa.me/5588994458356?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank">
+            <i class="fab fa-whatsapp"></i> Falar no WhatsApp
+        </a>
+        
+        <div style="margin-top: 30px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+            <div style="background: rgba(255, 255, 255, 0.1); padding: 15px 25px; border-radius: 15px;">
+                <i class="fas fa-clock"></i> Sáb-Dom: 9h às 19h
+            </div>
+            <div style="background: rgba(255, 255, 255, 0.1); padding: 15px 25px; border-radius: 15px;">
+                <i class="fas fa-map-marker-alt"></i> CAMOCIM - CE
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Ramy Tranças</h3>
+                <p>Especialista em tranças com técnicas modernas para realçar sua beleza natural e elevar sua autoestima.</p>
+                <div class="social-icons">
+                    <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                 
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Serviços</h3>
+                <a href="#servicos">Coroa Trançada Real</a>
+                <a href="#servicos">Encanto Esculpido</a>
+                <a href="#servicos">Espinha Imperial</a>
+              
+            </div>
+            
+            <div class="footer-col">
+                <h3>Contato</h3>
+                <p><i class="fas fa-phone-alt"></i> (88) 94458356</p>
+                <p><i class="fas fa-envelope"></i> </p>
+                <p><i class="fas fa-map-marker-alt"></i> CAMOCIM - Ceará</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2023 Ramy Tranças. Todos os direitos reservados.</p>       
+            <p>Desenvolvido com <i class="fas fa-heart" style="color: #ff6b6b;"></i> para realçar sua beleza</p>
+            <p>Programador Alex.Dev</p>
+        </div>
+    </footer>
+    
+    <!-- WhatsApp Float -->
+    <a class="whatsapp-float" href="https://wa.me/5588994458356?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- Modal Galeria -->
+    <div class="modal" id="modalGaleria">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <div class="modal-content">
+            <img class="modal-img" id="modalImg" src="img/logo.jpg" alt="Imagem ampliada">
+        </div>
+    </div>
+    
+    <script>
+        // Loader
+        window.addEventListener('load', function() {
+            const loader = document.getElementById('loader');
+            setTimeout(() => {
+                loader.classList.add('hidden');
+            }, 800);
+        });
+        
+        // Menu Mobile
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Fechar menu ao clicar em um link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', function() {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Scroll Animation
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeInOnScroll = function() {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementTop < windowHeight - 100) {
+                    element.classList.add('visible');
+                }
+            });
+        };
+        
+        // Executar na carga inicial e no scroll
+        fadeInOnScroll();
+        window.addEventListener('scroll', fadeInOnScroll);
+        
+        // Galeria Modal
+        const modal = document.getElementById('modalGaleria');
+        const modalImg = document.getElementById('modalImg');
+        const modalClose = document.getElementById('modalClose');
+        const galleryItems = document.querySelectorAll('.galeria-item');
+        
+        galleryItems.forEach(item => {
+            item.addEventListener('click', function() {
+                const imgSrc = this.querySelector('img').src;
+                modalImg.src = imgSrc;
+                modal.style.display = 'flex';
+                document.body.style.overflow = 'hidden';
+            });
+        });
+        
+        modalClose.addEventListener('click', function() {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        });
+        
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = 'auto';
+            }
+        });
+        
+        // Alterar cor do header no scroll
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.boxShadow = '0 8px 20px rgba(1, 63, 74, 0.15)';
+            } else {
+                header.style.boxShadow = '0 4px 12px rgba(0, 0, 0, 0.1)';
+            }
+        });
+        
+        // Atualizar ano no footer
+        document.querySelector('.footer-bottom p').innerHTML = `© ${new Date().getFullYear()} Ramy Tranças. Todos os direitos reservados.`;
+    </script>
+</body>
+</html>
